@@ -1,0 +1,5 @@
+[core]
+    remote = myremote
+['remote "myremote"']
+    url = gs://week8_mlops
+    credentialpath = ../pelagic-quanta-474118-c1-654dfe1c7dc5.json
